@@ -1,6 +1,10 @@
 # Web Application & API Penetration Testing – Horizon University Portal
 
-Security assessment of the Horizon University Portal (a student and administrator web application with PHP API endpoints), tested in a local environment (localhost). The assessment documents 7 high-severity findings, their remediation, and the retest results.
+This project is a security test of the **Horizon University Portal**, a web application used by students and administrators.
+
+We tested the application and its API for security weaknesses and found **7 high-severity vulnerabilities**. For each one, we documented the attack, fixed the code, and tested again to confirm the fix works.
+
+The testing was done on a local environment (localhost) only.
 
 ## Final Report
 
